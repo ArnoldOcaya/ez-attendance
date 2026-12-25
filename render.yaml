@@ -5,6 +5,7 @@ services:
     name: ez-attendance-api
     runtime: docker
     plan: free
+    region: frankfurt # the same region as the Neon database; cannot be changed later
     rootDir: backend
     healthCheckPath: /health
     envVars:

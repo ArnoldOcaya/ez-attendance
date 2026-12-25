@@ -54,7 +54,7 @@ To use the app in a browser (`npm run web`), add its address, such as `http://lo
 
 [Render](https://render.com) runs the API and the web version of the app; [Neon](https://neon.com) holds the database. Anyone with the address can open the sign-in page, but only people with an account get further.
 
-1. On Neon, create a project (PostgreSQL 17) and copy its host, database name, user and password.
+1. On Neon, create a project (PostgreSQL 17, region Frankfurt to match `render.yaml`) and copy its host, database name, user and password.
 2. On Render, choose **New > Blueprint** and pick this repository. It reads `render.yaml` and asks for:
 
    | Setting | Value |
