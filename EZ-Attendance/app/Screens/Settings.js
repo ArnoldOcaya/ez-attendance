@@ -7,7 +7,7 @@ export const confirmSignOut = (signOut) => confirm('Sign out', 'Are you sure you
 
 export function Settings({ navigation }) {
   const { signOut } = useAuth();
-  const about = () => notify('EZ-Attendance', `Version ${Constants.expoConfig?.version}\nDeveloped by Obangakene Arnold Pius`);
+  const about = () => notify('EZ-Attendance', `Version ${Constants.expoConfig?.version}\n© 2026 Obangakene Arnold Pius`);
   return (
     <Screen>
       <Card>

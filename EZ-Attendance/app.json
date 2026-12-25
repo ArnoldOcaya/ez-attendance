@@ -14,7 +14,7 @@
       "package": "com.ezattendance.app",
       "adaptiveIcon": {
         "foregroundImage": "./app/assets/adaptive-icon.png",
-        "backgroundColor": "#ffffff"
+        "backgroundColor": "#420475"
       },
       "blockedPermissions": ["android.permission.RECORD_AUDIO"]
     },
@@ -28,7 +28,7 @@
       "expo-status-bar",
       [
         "expo-splash-screen",
-        { "image": "./app/assets/icon.png", "imageWidth": 220, "backgroundColor": "#ffffff" }
+        { "image": "./app/assets/adaptive-icon.png", "imageWidth": 220, "backgroundColor": "#420475" }
       ],
       [
         "expo-camera",

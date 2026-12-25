@@ -102,6 +102,6 @@ In `EZ-Attendance/`, `npm test` checks the spreadsheet reader.
 
 ## Credits
 
-Developed by Obangakene Arnold Pius (Reg. No: 21/U/0262/GCS/PS).
+© 2026 Obangakene Arnold Pius
 
 Special thanks to Mr. Julius Peter Odeke for his guidance, trust and support throughout the Mobile Web Programming course. Your mentorship has greatly influenced our career paths. You were really a blessing.
