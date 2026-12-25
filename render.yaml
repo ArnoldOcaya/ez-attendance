@@ -1,0 +1,43 @@
+# Free hosting on Render: the API, and the app as a website. The database is on Neon, because
+# Render deletes free databases after 30 days. Steps are in the README under "Put it online for free".
+services:
+  - type: web
+    name: ez-attendance-api
+    runtime: docker
+    plan: free
+    rootDir: backend
+    healthCheckPath: /health
+    envVars:
+      - key: PORT
+        value: "80"
+      - key: APP_ENV
+        value: production
+      - key: TRUST_PROXY
+        value: "1"
+      - key: DB_SSLMODE
+        value: require
+      - key: DB_HOST
+        sync: false
+      - key: DB_NAME
+        sync: false
+      - key: DB_USER
+        sync: false
+      - key: DB_PASSWORD
+        sync: false
+      - key: CORS_ORIGINS
+        sync: false
+  - type: web
+    name: ez-attendance
+    runtime: static
+    rootDir: EZ-Attendance
+    buildCommand: npm ci && npx expo export --platform web
+    staticPublishPath: ./dist
+    headers:
+      - path: /*
+        name: X-Robots-Tag
+        value: noindex
+    envVars:
+      - key: NODE_VERSION
+        value: "24"
+      - key: EXPO_PUBLIC_API_URL
+        sync: false

@@ -1,0 +1,7 @@
+.env
+node_modules/
+
+# The original MySQL dump has real login records. Keep it on this computer only.
+/ez-attendance.sql
+# Downloaded from the app
+*passwords.csv

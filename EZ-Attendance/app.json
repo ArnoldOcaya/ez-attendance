@@ -1,0 +1,43 @@
+{
+  "expo": {
+    "name": "EZ-Attendance",
+    "slug": "EZ-Attendance",
+    "version": "2.0.0",
+    "orientation": "portrait",
+    "icon": "./app/assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.ezattendance.app"
+    },
+    "android": {
+      "package": "com.ezattendance.app",
+      "adaptiveIcon": {
+        "foregroundImage": "./app/assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "blockedPermissions": ["android.permission.RECORD_AUDIO"]
+    },
+    "web": {
+      "favicon": "./app/assets/favicon.png"
+    },
+    "plugins": [
+      "expo-font",
+      "expo-secure-store",
+      "expo-sharing",
+      "expo-status-bar",
+      [
+        "expo-splash-screen",
+        { "image": "./app/assets/icon.png", "imageWidth": 220, "backgroundColor": "#ffffff" }
+      ],
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "EZ-Attendance uses the camera to scan your lecturer's QR code.",
+          "microphonePermission": false,
+          "recordAudioAndroid": false
+        }
+      ]
+    ]
+  }
+}
