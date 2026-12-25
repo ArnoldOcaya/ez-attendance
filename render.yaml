@@ -28,7 +28,7 @@ services:
       - key: CORS_ORIGINS
         sync: false
   - type: web
-    name: ez-attendance
+    name: ez-attendance-app
     runtime: static
     rootDir: EZ-Attendance
     buildCommand: npm ci && npx expo export --platform web

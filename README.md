@@ -61,7 +61,7 @@ To use the app in a browser (`npm run web`), add its address, such as `http://lo
    | --- | --- |
    | `DB_HOST`, `DB_NAME`, `DB_USER`, `DB_PASSWORD` | From Neon |
    | `EXPO_PUBLIC_API_URL` | The API's address, normally `https://ez-attendance-api.onrender.com` |
-   | `CORS_ORIGINS` | The app's address, normally `https://ez-attendance.onrender.com` |
+   | `CORS_ORIGINS` | The app's address, normally `https://ez-attendance-app.onrender.com` |
 
    Render adds letters to an address that is already taken. If that happens, correct the last two settings and redeploy both services.
 3. The tables are created when the API starts. Add yourself as the first administrator from your own computer, in `backend/`:
